@@ -1,0 +1,6 @@
+svc,volume,elec_yr_share,fall_share,primary_share,phone_share,fulfillment_share,mean_sla_days,mean_days_open,log_volume
+Board of Elections Compliments,1,1.0,0.0,1.0,0.0,1.0,2.0,2.0,0.6931471805599453
+HHS Voter Registration,4,0.75,0.25,0.0,1.0,0.0,1.0,0.0,1.6094379124341003
+Recruiter Questions and Status of Questionnaire,1,1.0,1.0,0.0,1.0,1.0,2.0,19.0,0.6931471805599453
+Registering to Vote at a Business Address or PO Box,1,0.0,0.0,0.0,1.0,0.0,1.0,0.0,0.6931471805599453
+Voter Registration Lists used to Select Citizens for Jury Duty,4,0.5,0.25,0.25,1.0,0.5,2.0,0.0,1.6094379124341003

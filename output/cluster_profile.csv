@@ -1,0 +1,4 @@
+cluster,cluster_name,services,requests,request_share,elec_yr_share,fall_share,primary_share,phone_share,fulfillment_share,mean_sla_days,mean_days_open
+0,Front-door information,15,2077,0.758,0.75,0.502,0.115,0.991,0.012,1.27,0.008
+1,Record updates and casework,7,593,0.216,0.722,0.383,0.121,0.809,0.28,1.841,0.489
+2,Election-cycle and results questions,3,71,0.026,0.986,0.085,0.366,0.986,0.014,1.873,0.0
